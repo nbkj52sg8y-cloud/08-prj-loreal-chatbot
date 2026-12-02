@@ -136,6 +136,11 @@ body {
   background: var(--color-muted);
 }
 
+.chat-form button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
 .chat-form button:focus {
   outline: 2px solid var(--color-gold);
   outline-offset: 2px;

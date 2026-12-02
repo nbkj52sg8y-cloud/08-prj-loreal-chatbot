@@ -9,6 +9,8 @@ L’Oréal is exploring the power of AI, and your job is to showcase what's poss
 
 ## ☁️ Cloudflare Note
 
-When deploying through Cloudflare, make sure your API request body (in `script.js`) includes a `messages` array and handle the response by extracting `data.choices[0].message.content`.
+Set `WORKER_URL` in `script.js` to the class-hosted Cloudflare Worker URL before sending chat messages. The browser sends the conversation as a `messages` array and displays the reply from `data.choices[0].message.content`.
+
+Never put an OpenAI API key in the frontend or this repository. The Worker should store it as a Cloudflare secret named `OPENAI_API_KEY`.
 
 Enjoy building your L’Oréal beauty assistant! 💄
