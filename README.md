@@ -7,10 +7,10 @@ L’Oréal is exploring the power of AI, and your job is to showcase what's poss
 1. In the GitHub repo, click the **Code** button and select **Open with Codespaces → New codespace**.
 2. Once your codespace is ready, open the `index.html` file via the live preview.
 
-## ☁️ Cloudflare Note
+## 💬 Chatbot
 
-Set `WORKER_URL` in `script.js` to the class-hosted Cloudflare Worker URL before sending chat messages. The browser sends the conversation as a `messages` array and displays the reply from `data.choices[0].message.content`.
+The chatbot provides built-in responses about beauty topics and remembers your name, recent beauty topic, and earlier questions while the page is open. Conversation history stays in browser memory and is cleared when you reload or close the page. Responses do not use an AI service or require an API key. The `RESOURCE_cloudflare-worker.js` file is an optional example and is not used by the chatbot.
 
-Never put an OpenAI API key in the frontend or this repository. The Worker should store it as a Cloudflare secret named `OPENAI_API_KEY`.
+Never put an OpenAI API key in frontend code or commit it to this repository.
 
 Enjoy building your L’Oréal beauty assistant! 💄
