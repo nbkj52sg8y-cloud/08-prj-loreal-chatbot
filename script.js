@@ -128,6 +128,7 @@ chatForm.addEventListener("submit", (e) => {
     { role: "assistant", content: reply },
   );
 
+  chatWindow.replaceChildren();
   addMessage("You", text, "user");
   userInput.value = "";
   addMessage("L'Oréal Beauty Assistant", reply, "ai");
